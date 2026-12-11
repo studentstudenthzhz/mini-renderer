@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/student/Desktop/laaaa00I/projects/mini-renderer/build/cmake_install.cmake",
+		"C:/Users/student/Desktop/laaaa00I/projects/mini-renderer/build/external/glfw/cmake_install.cmake",
+		"C:/Users/student/Desktop/laaaa00I/projects/mini-renderer/build/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
